@@ -1,0 +1,8 @@
+{
+  "appId": "com.sakuranihongo.n5",
+  "appName": "桜日語 N5",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
